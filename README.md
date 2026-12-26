@@ -31,4 +31,4 @@ For a 30-day Google Ads review, use `python3 -m src.audit.campaign_health --days
 
 [Inbox code](src/inbox/accelerator.py) · [Campaign checks](src/audit/campaign_health.py) · [Marketing intelligence agent](https://github.com/silvermanjared-web/marketing-intelligence-agent)
 
-[Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
+[What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
