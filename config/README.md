@@ -9,7 +9,7 @@
 5. Download the credentials JSON and save it as an ignored local file named `credentials.json`
 6. On first authorization, the resulting token is saved as an ignored local file named `token.json`
 
-Reference: [Gmail API Python Quickstart](https://developers.google.com/gmail/api/quickstart/python)
+Follow the [Gmail API quickstart for Python](https://developers.google.com/workspace/gmail/api/quickstart/python) to test the connection.
 
 Do not commit OAuth credentials or tokens. The repository `.gitignore` excludes the default local filenames, but you should still treat them as private machine-local files.
 
@@ -31,7 +31,7 @@ Run the inbox accelerator without flags first. It defaults to a dry run and does
 
 ## Google Ads API Setup
 
-1. Apply for a [Google Ads API developer token](https://developers.google.com/google-ads/api/docs/get-started/dev-token)
+1. Apply for a [Google Ads API developer token](https://developers.google.com/google-ads/api/docs/api-policy/developer-token)
 2. Create OAuth 2.0 credentials in the [Google Cloud Console](https://console.cloud.google.com/)
 3. Generate a refresh token using the [OAuth2 playground](https://developers.google.com/oauthplayground/) or the Google Ads API client library auth helper
 
