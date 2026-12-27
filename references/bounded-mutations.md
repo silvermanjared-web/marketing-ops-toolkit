@@ -1,11 +1,9 @@
-# Five Bounded Mutation Patterns
+# What changes when you confirm?
 
-The public execution layer demonstrates five write contracts:
+The [execution code](../src/execution/bounded.py) requires confirmation for five operations. Three write files in the output directory you choose.
 
-1. `mutation.inbox_apply` — execute reviewed Gmail rules through the existing narrow workflow.
-2. `mutation.state_reset` — reset local inbox-processing state.
-3. `mutation.brief_write` — write an executive brief under an admitted output root.
-4. `mutation.audit_snapshot` — persist an audit snapshot under an admitted output root.
-5. `mutation.recommendations_export` — export reviewed recommendations under an admitted output root.
+- `mutation.brief_write` saves a brief.
+- `mutation.audit_snapshot` saves an audit snapshot.
+- `mutation.recommendations_export` saves recommendations.
 
-The point is not the number five. The point is that each mutation has a name, a boundary, a confirmation rule, and a receipt.
+For `mutation.inbox_apply` and `mutation.state_reset`, the wrapper returns a receipt marked `executed` with a suggested command. It leaves Gmail and the local processing state unchanged. The [inbox utility](../src/inbox/accelerator.py) performs those actions when you run it separately.

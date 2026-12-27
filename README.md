@@ -29,6 +29,6 @@ With the appropriate credentials configured, `python3 -m src.inbox.accelerator` 
 
 For a 30-day Google Ads review, use `python3 -m src.audit.campaign_health --days 30`. Compare the findings with [the lead handoff checklist](https://github.com/silvermanjared-web/marketing-ops-playbooks/blob/main/frameworks/lead-handoff.md) before changing spend.
 
-[Inbox code](src/inbox/accelerator.py) · [Campaign checks](src/audit/campaign_health.py) · [Marketing intelligence agent](https://github.com/silvermanjared-web/marketing-intelligence-agent)
+[Inbox code](src/inbox/accelerator.py) · [Campaign checks](src/audit/campaign_health.py) · [Sample morning briefing](https://github.com/silvermanjared-web/marketing-intelligence-agent/blob/main/examples/example-run.md)
 
 [What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
